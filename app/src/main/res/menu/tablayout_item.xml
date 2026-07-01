@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/it_search"
+        android:icon="@drawable/baseline_search_24"
+        android:title="Search" />
+
+    <item
+        android:id="@+id/it_trending"
+        android:icon="@drawable/baseline_trending_up_24"
+        android:title="Trending" />
+    <item
+        android:id="@+id/it_favo"
+        android:icon="@drawable/baseline_favorite_24"
+        android:title="Favorite" />
+</menu>
